@@ -1,0 +1,20 @@
+{
+  "name": "Lab06 multiple linear regression - used car price (lakh PKR)",
+  "author": "Alishba Zakir (2024-SE-02)",
+  "course": "CS-3105 Machine Learning Lab",
+  "saved_on": "2026-12-10",
+  "source": "pakistan_used_cars_clean.csv",
+  "reference_year": 2020,
+  "training_steps": "Lab06 Task 4-6: 6 models, Cash, 2005-2018, Petrol/CNG, 1-40 lakh, 1k-300k km; Age=2020-Year; one-hot Model (drop first=Alto); LinearRegression; 80/20 split, random_state=42",
+  "ads_per_model": {
+    "Cultus VXR": 1107,
+    "Alto": 971,
+    "Corolla GLI": 724,
+    "Mehran VXR": 422,
+    "Civic": 318,
+    "City IVTEC": 286
+  },
+  "rebuilt_from_notebook_coefficients": false,
+  "python_version": "3.13.18",
+  "sklearn_version": "1.9.1"
+}
