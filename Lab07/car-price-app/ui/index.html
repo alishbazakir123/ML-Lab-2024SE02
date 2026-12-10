@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Used Car Price Estimator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <p class="eyebrow">Lab 07 · Lab 06 model, live</p>
+    <h1>What is your used car worth?</h1>
+    <p class="sub">Pick a car, enter its details and get an estimate in PKR.</p>
+
+    <form id="form" novalidate>
+      <label for="model">Car model</label>
+      <select id="model" required><option>Loading…</option></select>
+      <p class="hint" id="model-hint"></p>
+
+      <div class="row">
+        <div>
+          <label for="year">Year</label>
+          <input id="year" type="number" inputmode="numeric" value="2016" required>
+        </div>
+        <div>
+          <label for="km">Mileage (km)</label>
+          <input id="km" type="number" inputmode="numeric" value="60000" required>
+        </div>
+      </div>
+
+      <label for="fuel">Fuel</label>
+      <select id="fuel"><option>Petrol</option><option>CNG</option></select>
+
+      <button id="go" type="submit">Estimate price</button>
+    </form>
+
+    <section id="result" aria-live="polite" hidden></section>
+    <p class="foot">Estimates come from a linear regression trained on OLX Pakistan ads (2005–2018 cars). Not a valuation.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
