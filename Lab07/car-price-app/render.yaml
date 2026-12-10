@@ -1,6 +1,0 @@
-services:
-  - type: web
-    name: used-car-price-estimator
-    runtime: docker
-    plan: free
-    healthCheckPath: /health
